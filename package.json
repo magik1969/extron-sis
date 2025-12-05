@@ -1,0 +1,30 @@
+{
+  "name": "extron-sis",
+  "version": "1.0.0",
+  "description": "Extron audio device encoder/decoder based on Simple Instruction Set (SIS) protocol",
+  "keywords": [
+    "extron",
+    "audio",
+    "device",
+    "control",
+    "protocol",
+    "sis"
+  ],  
+  "license": "MIT",
+  "author": {
+    "name": "Mariusz Czernik <mariusz@infotechnika.pl>"
+  },
+  "type": "commonjs",
+  "main": "extron.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/magik1969/extron-sis.git"
+  },
+   "bugs": {
+    "url": "https://github.com/magik1969/extron-sis/issues",
+    "email": "control@infotechnika.pl"
+  }
+}
